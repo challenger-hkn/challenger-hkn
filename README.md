@@ -4,7 +4,7 @@
 I'm a data scientist / machine learning engineer with a strong passion and eagerness to learn!
 - I’m working on machine learning, DL and NLP.
 - I'm currently learning as usual. 😂
-- I’m looking to collaborate with other Data Scientists.
+- I’m looking to collaborate with other data analist, data engineer and data scientists.
 <br />
 
 ### 💻 <ins>My Projects:<ins>
